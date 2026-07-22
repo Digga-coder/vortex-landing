@@ -1,0 +1,596 @@
+<title>VORTEX · 2º Aniversario · 15 Agosto 2026 · Murchante</title>
+<meta name="description" content="VORTEX vuelve a Murchante: 2º aniversario. Techno &amp; House el 15 de agosto de 2026 en el Pajar de Sebastián. Charles Ramirez aka DJ Patt, Angel Deep, Mireya Vice, Hodei6z y DJ Antuan. Aforo limitado.">
+<style>
+/* ============ FUENTES ============ */
+@font-face{font-family:'Orbitron';font-style:normal;font-weight:400 900;font-display:swap;src:url(data:font/woff2;base64,{{ORBITRON}}) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(data:font/woff2;base64,{{P300}}) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,{{P400}}) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,{{P600}}) format('woff2');}
+
+/* ============ TOKENS ============ */
+:root{
+  --header-h:5.5rem;
+  --bg:#050605;
+  --bg-panel:#101410;
+  --bg-card:#0b0e0b;
+  --text:#EAEAEA;
+  --text-dim:#9aa39a;
+  --primary:#84FF00;
+  --secondary:#BFFF00;
+  --line:rgba(132,255,0,.22);
+  --glow:rgba(132,255,0,.55);
+  --font-display:'Orbitron',ui-sans-serif,system-ui,sans-serif;
+  --font-body:'Poppins',ui-sans-serif,system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);overflow-x:hidden;font-weight:300;line-height:1.6}
+.container{max-width:1160px;margin:0 auto;padding:0 1.5rem}
+ul{list-style:none}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--font-display);color:var(--text);text-wrap:balance}
+.section-title{font-size:clamp(2rem,5vw,3rem);text-transform:uppercase;letter-spacing:.06em;text-align:center;margin-bottom:3.5rem;text-shadow:0 0 18px rgba(132,255,0,.45)}
+section{padding:6rem 0}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+
+/* ============ HEADER ============ */
+#header{position:fixed;top:0;left:0;width:100%;background:rgba(5,6,5,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:1000;border-bottom:1px solid var(--line)}
+.header__container{height:var(--header-h);display:flex;justify-content:space-between;align-items:center}
+.header__logo{display:flex;align-items:center;gap:.75rem}
+.header__logo img{height:3.4rem;width:auto}
+.header__logo span{font-family:var(--font-display);font-weight:900;font-size:1.35rem;letter-spacing:.28em;padding-left:.28em}
+.header__actions{display:flex;align-items:center;gap:1rem}
+.nav__list{display:flex;gap:2.4rem}
+.nav__link{font-family:var(--font-display);font-size:.92rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text);transition:color .3s,text-shadow .3s}
+.nav__link:hover{color:var(--primary);text-shadow:0 0 12px var(--glow)}
+.nav__toggle,.nav__close{display:none;background:none;border:none;color:var(--text);cursor:pointer}
+.nav__toggle svg,.nav__close svg{width:1.7rem;height:1.7rem}
+
+.cta-button{display:inline-block;padding:.8rem 2rem;font-family:var(--font-display);font-weight:700;letter-spacing:.08em;border:2px solid var(--primary);color:var(--text);border-radius:50px;transition:all .3s;background:transparent;text-align:center;cursor:pointer}
+.cta-button:hover{background:var(--primary);color:var(--bg);box-shadow:0 0 28px var(--glow)}
+.cta-button--solid{background:var(--primary);color:var(--bg)}
+.cta-button--solid:hover{box-shadow:0 0 34px var(--glow)}
+
+@media (max-width:920px){
+  .cta-button--header{display:none}
+  .nav__toggle{display:block}
+  .nav{position:fixed;inset:0;left:auto;width:min(100%,26rem);background:rgba(5,6,5,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transform:translateX(105%);transition:transform .4s;padding-top:7rem;z-index:1001;border-left:1px solid var(--line)}
+  .nav.show-menu{transform:translateX(0)}
+  .nav__list{flex-direction:column;text-align:center;gap:2.6rem}
+  .nav__link{font-size:1.3rem}
+  .nav__close{display:block;position:absolute;top:1.6rem;right:1.6rem}
+}
+
+/* ============ HERO ============ */
+.main{padding-top:var(--header-h)}
+#hero{min-height:calc(100vh - var(--header-h));display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:3.5rem 1.5rem 4.5rem;overflow:hidden}
+#vortex-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.85}
+#hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 30%,rgba(5,6,5,.88) 78%);z-index:1;pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:60rem}
+.hero-eyebrow{font-family:var(--font-display);font-size:clamp(.68rem,2vw,.85rem);letter-spacing:.42em;color:var(--secondary);text-transform:uppercase;margin-bottom:1.4rem}
+.hero-title{font-size:clamp(3.4rem,13vw,7.5rem);font-weight:900;line-height:.95;letter-spacing:.1em;padding-left:.1em;text-shadow:0 0 32px rgba(132,255,0,.55),0 0 90px rgba(132,255,0,.25)}
+.hero-sub{font-family:var(--font-display);font-size:clamp(.8rem,2.4vw,1.05rem);letter-spacing:.5em;text-transform:uppercase;color:var(--text-dim);margin:1.2rem 0 1.8rem;padding-left:.5em}
+.hero-date{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,4.5vw,2.4rem);color:var(--primary);letter-spacing:.18em;padding-left:.18em;text-shadow:0 0 20px var(--glow);font-variant-numeric:tabular-nums}
+.hero-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin:1.9rem 0}
+.chip{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:rgba(5,6,5,.55);border-radius:50px;padding:.5rem 1.1rem;font-size:.86rem;color:#cfd6cf}
+.chip svg{width:.95rem;height:.95rem;color:var(--primary);flex:none}
+.countdown{display:flex;justify-content:center;gap:clamp(.8rem,3vw,2rem);margin:0 0 2.3rem;font-variant-numeric:tabular-nums}
+.count-box{min-width:4.4rem}
+.count-num{font-family:var(--font-display);font-weight:700;font-size:clamp(1.7rem,5vw,2.6rem);color:var(--text);text-shadow:0 0 14px rgba(132,255,0,.5)}
+.count-label{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--text-dim);margin-top:.2rem}
+.hero-note{margin-top:1.1rem;font-size:.8rem;color:var(--text-dim);letter-spacing:.08em}
+
+/* ============ MARQUEE ============ */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#070907;overflow:hidden;padding:.85rem 0}
+.marquee__track{display:flex;width:max-content;animation:marquee 26s linear infinite;will-change:transform}
+.marquee__track span{font-family:var(--font-display);font-size:.85rem;letter-spacing:.32em;text-transform:uppercase;color:var(--secondary);white-space:nowrap;padding-right:.32em}
+.marquee__track b{color:var(--text);font-weight:400;padding:0 1.2rem}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ============ ABOUT ============ */
+.about-content{display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center}
+.about-text h2{font-size:clamp(1.8rem,4vw,2.6rem);text-transform:uppercase;letter-spacing:.05em;margin-bottom:1.6rem;text-shadow:0 0 16px rgba(132,255,0,.4)}
+.about-text p{color:#c9d0c9;margin-bottom:1.1rem;max-width:34rem}
+.features-list{margin:1.6rem 0 1.8rem;display:grid;gap:.85rem}
+.features-list li{display:flex;align-items:center;gap:.85rem;color:var(--text);font-weight:400}
+.features-list svg{width:1.25rem;height:1.25rem;color:var(--primary);flex:none;filter:drop-shadow(0 0 6px var(--glow))}
+.about-media{display:grid;gap:1.4rem}
+.about-image{position:relative}
+.about-image img{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 0 46px rgba(132,255,0,.28)}
+.about-image figcaption{position:absolute;left:.9rem;bottom:.9rem;background:rgba(5,6,5,.8);border:1px solid var(--line);border-radius:50px;padding:.35rem 1rem;font-family:var(--font-display);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary)}
+.about-image--past{max-width:56%;justify-self:end;opacity:.9}
+.about-image--past img{box-shadow:0 0 24px rgba(132,255,0,.16)}
+
+/* ============ LINE-UP ============ */
+#lineup{background:var(--bg-panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.headliner{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg-card);margin-bottom:2.5rem}
+.headliner__art{position:relative;min-height:31rem;background:#0b0e0b}
+.headliner__photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 6%}
+.headliner__info{padding:clamp(1.8rem,4vw,3.2rem);display:flex;flex-direction:column;justify-content:center;gap:.6rem}
+.headliner__tag{font-family:var(--font-display);font-size:.7rem;letter-spacing:.36em;color:var(--secondary);text-transform:uppercase}
+.headliner__name{font-size:clamp(2rem,5vw,3.2rem);font-weight:900;line-height:1.02;text-transform:uppercase;text-shadow:0 0 20px rgba(132,255,0,.45)}
+.headliner__alias{font-family:var(--font-display);color:var(--primary);letter-spacing:.2em;font-size:1rem;text-transform:uppercase}
+.headliner__desc{color:var(--text-dim);font-size:.95rem;margin-top:.6rem;max-width:28rem}
+.artists-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+.artist-card{background:var(--bg-card);border:1px solid rgba(132,255,0,.14);text-align:center;border-radius:12px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.artist-card:hover{transform:translateY(-8px);box-shadow:0 0 30px rgba(191,255,0,.4);border-color:var(--line)}
+.artist-photo{width:100%;aspect-ratio:4/5;object-fit:cover}
+.artist-art{width:100%;aspect-ratio:4/5;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.artist-art--ring{background:
+  radial-gradient(circle at 50% 50%,rgba(132,255,0,.16) 0,transparent 34%),
+  repeating-radial-gradient(circle at 50% 50%,rgba(132,255,0,.34) 0 1px,transparent 1px 13%),
+  conic-gradient(from 180deg at 50% 50%,#050605 0deg,#0e1a06 110deg,#050605 200deg,#12210a 300deg,#050605 360deg)}
+.artist-art .initials{font-family:var(--font-display);font-weight:900;font-size:clamp(2.4rem,6vw,3.4rem);letter-spacing:.08em;padding-left:.08em;color:var(--text);text-shadow:0 0 22px var(--glow)}
+.artist-art .soon{position:absolute;bottom:.9rem;left:50%;transform:translateX(-50%);font-family:var(--font-display);font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--text-dim);white-space:nowrap}
+.artist-info{padding:1.2rem 1rem 1.4rem}
+.artist-info h3{font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase}
+.artist-info .artist-alias{color:var(--primary);font-family:var(--font-display);font-size:.72rem;letter-spacing:.24em;margin-top:.35rem;text-transform:uppercase}
+.artists-grid{align-items:start}
+.artist-bio{margin-top:1rem;text-align:center}
+.artist-bio summary{list-style:none;display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-family:var(--font-display);font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--secondary);border:1px solid var(--line);border-radius:50px;padding:.42rem 1.05rem;transition:all .3s}
+.artist-bio summary::-webkit-details-marker{display:none}
+.artist-bio summary::after{content:"+";font-size:.9rem;line-height:1}
+.artist-bio[open] summary::after{content:"−"}
+.artist-bio summary:hover{border-color:var(--primary);color:var(--primary)}
+.artist-bio p{text-align:left;font-size:.84rem;color:var(--text-dim);margin-top:.9rem;line-height:1.65}
+.artist-genres{font-size:.74rem;color:var(--text-dim);letter-spacing:.08em;margin-top:.4rem;text-transform:uppercase}
+.headliner__info .artist-bio{text-align:left}
+
+/* ============ ENTRADAS ============ */
+.tickets-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-bottom:3rem}
+.ticket-card{position:relative;background:var(--bg-panel);border:1px solid rgba(132,255,0,.25);border-radius:14px;padding:2.4rem 1.8rem;text-align:center;display:flex;flex-direction:column;gap:.4rem}
+.ticket-card--featured{border-color:var(--primary);box-shadow:0 0 34px rgba(132,255,0,.22)}
+.ticket-badge{position:absolute;top:-.85rem;left:50%;transform:translateX(-50%);background:var(--primary);color:var(--bg);font-family:var(--font-display);font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;border-radius:50px;padding:.4rem 1.1rem;white-space:nowrap}
+.ticket-card h3{font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase;color:var(--primary)}
+.ticket-card .price{font-family:var(--font-display);font-size:3rem;font-weight:700;margin:.7rem 0;font-variant-numeric:tabular-nums;text-shadow:0 0 16px rgba(132,255,0,.4)}
+.ticket-card .ticket-fee{font-size:.76rem;color:var(--secondary);letter-spacing:.02em;margin-top:-.4rem}
+.ticket-card .ticket-when{font-size:.82rem;color:var(--text-dim);letter-spacing:.04em}
+.ticket-card .ticket-includes{margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(132,255,0,.15);font-size:.9rem;color:#c9d0c9}
+.ticket-card .ticket-includes strong{color:var(--text);font-weight:600}
+.buy-online{text-align:center;margin-bottom:3rem}
+.cta-button--buy{padding:1.05rem 2.8rem;font-size:1.02rem}
+.buy-online__note{margin-top:.9rem;font-size:.82rem;color:var(--text-dim)}
+.sale-panel{background:var(--bg-card);border:1px solid var(--line);border-radius:14px;padding:2.4rem clamp(1.5rem,4vw,3rem)}
+a.sale-item{border:1px solid transparent;border-radius:12px;transition:border-color .3s,background .3s}
+a.sale-item:hover{border-color:var(--line);background:rgba(132,255,0,.05)}
+.sale-panel h3{font-size:1rem;letter-spacing:.28em;text-transform:uppercase;text-align:center;color:var(--secondary);margin-bottom:1.8rem}
+.sale-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;text-align:center}
+.sale-item{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:1rem .6rem}
+.sale-item svg{width:1.6rem;height:1.6rem;color:var(--primary);filter:drop-shadow(0 0 8px var(--glow))}
+.sale-item strong{font-family:var(--font-display);font-size:.86rem;letter-spacing:.1em;text-transform:uppercase}
+.sale-item span{font-size:.82rem;color:var(--text-dim)}
+.sale-contact{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-top:2.2rem}
+.sale-contact a{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);border-radius:50px;padding:.65rem 1.4rem;font-family:var(--font-display);font-size:.8rem;letter-spacing:.1em;transition:all .3s}
+.sale-contact a:hover{border-color:var(--primary);color:var(--primary);box-shadow:0 0 18px rgba(132,255,0,.3)}
+.sale-contact svg{width:1rem;height:1rem;color:var(--primary)}
+
+/* ============ FOOTER ============ */
+.footer{background:var(--bg-panel);border-top:1px solid var(--line);padding:4rem 0 2rem;text-align:center}
+.footer-logo{width:90px;margin:0 auto 1.2rem}
+.footer-brand{font-family:var(--font-display);font-weight:900;letter-spacing:.34em;padding-left:.34em;margin-bottom:1.8rem}
+.social-links{display:flex;justify-content:center;gap:1.4rem;margin-bottom:2.4rem}
+.social-links a{display:inline-flex;width:2.8rem;height:2.8rem;border:1px solid var(--line);border-radius:50%;align-items:center;justify-content:center;transition:all .3s}
+.social-links a:hover{border-color:var(--primary);box-shadow:0 0 16px rgba(132,255,0,.35)}
+.social-links svg{width:1.15rem;height:1.15rem;color:var(--text)}
+.footer-legal{max-width:760px;margin:0 auto;padding-top:2rem;border-top:1px solid rgba(132,255,0,.12);color:#848b84;text-align:left;font-size:.82rem}
+.footer-legal h4{font-family:var(--font-display);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#aab2aa;margin-bottom:1rem}
+.footer-legal p{margin-bottom:.9rem}
+.footer-legal strong{color:#c2c9c2}
+.footer-credits{margin-top:2.6rem;color:#555;font-size:.8rem}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee__track{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:920px){
+  .about-content{grid-template-columns:1fr;gap:2.6rem}
+  .headliner{grid-template-columns:1fr}
+  .headliner__art{min-height:0;aspect-ratio:4/5}
+  .artists-grid{grid-template-columns:repeat(2,1fr)}
+  .tickets-grid{grid-template-columns:1fr;max-width:26rem;margin-left:auto;margin-right:auto}
+  .sale-grid{grid-template-columns:1fr}
+  section{padding:4.2rem 0}
+}
+@media (max-width:520px){
+  .artists-grid{grid-template-columns:1fr}
+}
+</style>
+
+<header id="header">
+  <div class="container header__container">
+    <a href="#hero" class="header__logo" aria-label="VORTEX — inicio">
+      <img src="data:image/png;base64,{{LOGO}}" alt="Logo de VORTEX">
+      <span>VORTEX</span>
+    </a>
+    <nav class="nav" id="nav-menu" aria-label="Navegación principal">
+      <ul class="nav__list">
+        <li><a href="#hero" class="nav__link">Inicio</a></li>
+        <li><a href="#about" class="nav__link">La fiesta</a></li>
+        <li><a href="#lineup" class="nav__link">Line-up</a></li>
+        <li><a href="#entradas" class="nav__link">Entradas</a></li>
+      </ul>
+      <button class="nav__close" id="nav-close" aria-label="Cerrar menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </nav>
+    <div class="header__actions">
+      <a href="#entradas" class="cta-button cta-button--header" data-tickets>Comprar entradas</a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+
+  <section id="hero">
+    <canvas id="vortex-canvas" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Fiestas de Murchante · Navarra — 2º aniversario</p>
+      <h1 class="hero-title">VORTEX</h1>
+      <p class="hero-sub">Techno · House</p>
+      <p class="hero-date">15 · 08 · 2026</p>
+      <div class="hero-chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Pajar de Sebastián · C/ Tejería, 1 · Murchante</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>16:00 — 06:00</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Aforo limitado · +18</span>
+      </div>
+      <div class="countdown" id="countdown" aria-label="Cuenta atrás para el evento">
+        <div class="count-box"><div class="count-num" id="cd-days">--</div><div class="count-label">días</div></div>
+        <div class="count-box"><div class="count-num" id="cd-hours">--</div><div class="count-label">horas</div></div>
+        <div class="count-box"><div class="count-num" id="cd-mins">--</div><div class="count-label">min</div></div>
+        <div class="count-box"><div class="count-num" id="cd-secs">--</div><div class="count-label">seg</div></div>
+      </div>
+      <a href="#entradas" class="cta-button cta-button--solid" data-tickets>Consigue tu entrada</a>
+      <p class="hero-note">Entrada + copa en todos los tramos · Sonido premium · Zona exterior e interior</p>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee-track">
+      <span>Vortex 2º aniversario<b>●</b>15 agosto 2026<b>●</b>Techno · House<b>●</b>Pajar de Sebastián · Murchante<b>●</b>Aforo limitado<b>●</b></span>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text reveal">
+          <h2>¿Qué es VORTEX?</h2>
+          <p>VORTEX nace como un nuevo concepto de fiesta electrónica que apuesta por la calidad, la innovación y una imagen cuidada. Queremos que notes la diferencia: sonido potente, estética impecable y una energía que no se apaga.</p>
+          <p>Tras el éxito de la primera edición, en 2026 el portal vuelve a abrirse en plenas Fiestas de Murchante para celebrar el <strong>2º aniversario</strong>: catorce horas de techno y house sin pausa.</p>
+          <ul class="features-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg>Sonido premium</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/></svg>Zona exterior e interior</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Aforo limitado</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4Z"/><path d="M13 7v10"/></svg>Entrada + copa en todos los tramos</li>
+          </ul>
+          <p>Una atmósfera creada para despertar los sentidos, soltar el ego y danzar hacia el núcleo de uno mismo.</p>
+        </div>
+        <div class="about-media">
+          <figure class="about-image reveal">
+            <img src="data:image/jpeg;base64,{{CARTEL26}}" alt="Cartel oficial de VORTEX 2026, 2º aniversario" loading="lazy">
+            <figcaption>Cartel oficial · 2026</figcaption>
+          </figure>
+          <figure class="about-image about-image--past reveal">
+            <img src="data:image/jpeg;base64,{{FLYER2025}}" alt="Cartel de la primera edición de VORTEX, San Roque 2025" loading="lazy">
+            <figcaption>1ª edición · 2025</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lineup">
+    <div class="container">
+      <h2 class="section-title">Line-up 2026</h2>
+
+      <article class="headliner reveal">
+        <div class="headliner__art">
+          <img class="headliner__photo" src="data:image/jpeg;base64,{{CHARLES}}" alt="Fotografía de Charles Ramirez, aka DJ Patt" loading="lazy">
+        </div>
+        <div class="headliner__info">
+          <p class="headliner__tag">Cabeza de cartel</p>
+          <h3 class="headliner__name">Charles Ramirez</h3>
+          <p class="headliner__alias">aka DJ Patt</p>
+          <p class="headliner__desc">El plato fuerte del 2º aniversario. Techno y house de alto voltaje para conducir la noche desde el atardecer hasta el amanecer.</p>
+        </div>
+      </article>
+
+      <div class="artists-grid">
+        <div class="artist-card reveal">
+          <img class="artist-photo" src="data:image/jpeg;base64,{{ANGEL}}" alt="Fotografía del DJ Angel Deep" loading="lazy">
+          <div class="artist-info"><h3>Angel Deep</h3></div>
+        </div>
+        <div class="artist-card reveal">
+          <img class="artist-photo" src="data:image/jpeg;base64,{{MIREYA}}" alt="Fotografía de la DJ Mireya Vice" loading="lazy">
+          <div class="artist-info">
+            <h3>Mireya Vice</h3>
+            <p class="artist-genres">Tech House · House</p>
+            <details class="artist-bio">
+              <summary>Bio</summary>
+              <p>DJ valenciana. Su estilo se mueve entre el tech house y el house, y cada una de sus sesiones es diferente.</p>
+            </details>
+          </div>
+        </div>
+        <div class="artist-card reveal">
+          <img class="artist-photo" src="data:image/jpeg;base64,{{HODEI}}" alt="Fotografía del DJ Hodei6z" loading="lazy">
+          <div class="artist-info">
+            <h3>Hodei6z</h3>
+            <p class="artist-genres">Afro House · Minimal · Techno</p>
+            <details class="artist-bio">
+              <summary>Bio</summary>
+              <p>Hodei Zabalza (Olite/Erriberri, Navarra, 1999) comenzó muy pronto su andadura en la música, con nueve años de percusión y otros tantos de guitarra eléctrica. Por influencia de amigos cercanos descubrió la música electrónica, y empezó a explorar varios estilos manteniendo siempre una esencia melódica envolvente con ritmos marcados entre 118 y 130 bpm.</p>
+              <p>Sus sesiones destacan por una gran selección musical: arrancan a bajos bpm con melodías tribales de afro house, siguen con temas más movidos de minimal y deep house, de ritmos elegantes y sutiles que te llevan por su viaje musical, y acaban con sonidos más agresivos y a más bpm, inclinándose hacia el techno y el electro.</p>
+              <p>Muy comprometido con la cultura electrónica y de club, desarrolla los eventos Smooth Sounds en su pueblo natal para impulsar la escena local con invitados de Navarra y Euskadi. Actualmente frecuenta clubs de Iruña y Vitoria-Gasteiz y realiza su programa mensual Smooth Sounds Radioshow en DLC Kultur (Iruña).</p>
+            </details>
+          </div>
+        </div>
+        <div class="artist-card reveal">
+          <img class="artist-photo" src="data:image/jpeg;base64,{{ANTUAN}}" alt="Fotografía de DJ Antuan con sus vinilos" loading="lazy">
+          <div class="artist-info">
+            <h3>DJ Antuan</h3>
+            <p class="artist-genres">Trance · Progressive · Vinilo</p>
+            <details class="artist-bio">
+              <summary>Bio</summary>
+              <p>Destaca por pinchar con vinilo, con mezclas frescas, ritmos potentes y buena vibra. Ha formado parte de eventos destacados como Valhala (Soria), el Festival Remember de Romanos (Zaragoza) y la Feria del Vinilo de Bilbao, además del pub La Luna (Alfaro) y el pub Tótem (Rincón de Soto), y es residente en Happy Party Alfaro. Sus sesiones se caracterizan por mezclas potentes cargadas de energía, conectando con el público en cada set.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entradas">
+    <div class="container">
+      <h2 class="section-title">Entradas</h2>
+      <div class="tickets-grid">
+        <div class="ticket-card ticket-card--featured reveal">
+          <span class="ticket-badge">A la venta</span>
+          <h3>1er tramo</h3>
+          <p class="price">11,70€</p>
+          <p class="ticket-fee">10€ entrada + 1,70€ gestión</p>
+          <p class="ticket-when">Anticipada · unidades limitadas</p>
+          <p class="ticket-includes"><strong>Entrada + copa</strong> incluida</p>
+        </div>
+        <div class="ticket-card reveal">
+          <h3>2º tramo</h3>
+          <p class="price">13,70€</p>
+          <p class="ticket-fee">12€ entrada + 1,70€ gestión</p>
+          <p class="ticket-when">Cuando se agote el 1er tramo</p>
+          <p class="ticket-includes"><strong>Entrada + copa</strong> incluida</p>
+        </div>
+        <div class="ticket-card reveal">
+          <h3>Taquilla</h3>
+          <p class="price">15€</p>
+          <p class="ticket-fee">En puerta · pago en efectivo</p>
+          <p class="ticket-when">El día del evento, según aforo</p>
+          <p class="ticket-includes"><strong>Entrada + copa</strong> incluida</p>
+        </div>
+      </div>
+
+      <div class="buy-online reveal" id="buy-online" hidden>
+        <a class="cta-button cta-button--solid cta-button--buy" data-tickets href="#entradas">Comprar entrada online</a>
+        <p class="buy-online__note">Pago seguro con tarjeta · Recibes tu entrada con código QR por email</p>
+      </div>
+
+      <div class="sale-panel reveal">
+        <h3>Puntos de venta</h3>
+        <div class="sale-grid">
+          <div class="sale-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong>Bonarea</strong>
+            <span>Murchante</span>
+          </div>
+          <div class="sale-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong>Jesús Clemos</strong>
+            <span>Tudela</span>
+          </div>
+          <a class="sale-item" id="sale-online" data-tickets href="#entradas">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg>
+            <strong>Online · QR</strong>
+            <span id="sale-online-note">Entradas con QR oficial</span>
+          </a>
+        </div>
+        <div class="sale-contact">
+          <a href="tel:+34692918737"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.22a2 2 0 0 1 2.11-.45c.85.31 1.73.53 2.63.65A2 2 0 0 1 22 16.92Z"/></svg>692 91 87 37</a>
+          <a href="https://instagram.com/vortex.oficial25" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@vortex.oficial25</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <img src="data:image/png;base64,{{LOGO}}" alt="Logo de VORTEX" class="footer-logo">
+    <p class="footer-brand">VORTEX</p>
+    <div class="social-links">
+      <a href="https://instagram.com/vortex.oficial25" target="_blank" rel="noopener noreferrer" aria-label="Instagram de VORTEX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="tel:+34692918737" aria-label="Teléfono de VORTEX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.22a2 2 0 0 1 2.11-.45c.85.31 1.73.53 2.63.65A2 2 0 0 1 22 16.92Z"/></svg></a>
+      <a href="mailto:manager.j.l.2019@gmail.com" aria-label="Email de VORTEX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+    </div>
+    <div class="footer-legal">
+      <h4>Aviso legal – Grabación de imágenes y sonido</h4>
+      <p>Durante este evento se realizarán grabaciones de vídeo y fotografías con fines promocionales, artísticos y/o documentales. Estas imágenes podrán ser utilizadas en los canales oficiales de comunicación de VORTEX (Instagram, web, vídeos post-evento, etc.).</p>
+      <p>Con tu asistencia al evento, autorizas expresamente la captación y uso de tu imagen en los términos mencionados.</p>
+      <p><strong>Responsable del tratamiento:</strong> VORTEX Rituals S.L.<br>Puedes ejercer tus derechos de acceso, rectificación, supresión u oposición escribiendo a <strong>manager.j.l.2019@gmail.com</strong>.</p>
+    </div>
+    <p class="footer-credits">© 2026 VORTEX. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============================================================
+     URL DE LA WEB DE COMPRA (app de entradas con Stripe + QR).
+     Déjala vacía y los botones seguirán llevando a los puntos de
+     venta. Ponla y se activa la compra online en toda la página.
+       · Prueba en local: 'http://localhost:3000'
+       · Producción:      'https://tu-proyecto.vercel.app'
+     ============================================================ */
+  var TICKETS_URL = '';
+
+  if (TICKETS_URL) {
+    document.querySelectorAll('[data-tickets]').forEach(function(a){
+      a.href = TICKETS_URL;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+    });
+    var panel = document.getElementById('buy-online');
+    if (panel) panel.hidden = false;
+    var nota = document.getElementById('sale-online-note');
+    if (nota) nota.textContent = 'Compra aquí con tarjeta';
+  }
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* --- Menú móvil --- */
+  var navMenu = document.getElementById('nav-menu');
+  var navToggle = document.getElementById('nav-toggle');
+  var navClose = document.getElementById('nav-close');
+  if (navToggle) navToggle.addEventListener('click', function(){ navMenu.classList.add('show-menu'); });
+  if (navClose) navClose.addEventListener('click', function(){ navMenu.classList.remove('show-menu'); });
+  navMenu.querySelectorAll('.nav__link').forEach(function(l){
+    l.addEventListener('click', function(){ navMenu.classList.remove('show-menu'); });
+  });
+
+  /* --- Cuenta atrás (15 ago 2026, 16:00 hora española) --- */
+  var target = new Date('2026-08-15T16:00:00+02:00').getTime();
+  var el = {
+    d: document.getElementById('cd-days'),
+    h: document.getElementById('cd-hours'),
+    m: document.getElementById('cd-mins'),
+    s: document.getElementById('cd-secs')
+  };
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function tick(){
+    var diff = target - Date.now();
+    if (diff <= 0) {
+      el.d.textContent = '00'; el.h.textContent = '00'; el.m.textContent = '00'; el.s.textContent = '00';
+      return;
+    }
+    el.d.textContent = pad(Math.floor(diff / 864e5));
+    el.h.textContent = pad(Math.floor(diff % 864e5 / 36e5));
+    el.m.textContent = pad(Math.floor(diff % 36e5 / 6e4));
+    el.s.textContent = pad(Math.floor(diff % 6e4 / 1e3));
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  /* --- Marquee: duplicar contenido para el bucle --- */
+  var track = document.getElementById('marquee-track');
+  track.innerHTML += track.innerHTML;
+
+  /* --- Reveal al hacer scroll --- */
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function(n){ io.observe(n); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(n){ n.classList.add('is-visible'); });
+  }
+
+  /* --- Vórtice en canvas --- */
+  var canvas = document.getElementById('vortex-canvas');
+  var ctx = canvas.getContext('2d');
+  var W, H, CX, CY, dpr;
+
+  function resize(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.clientWidth; H = canvas.clientHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    CX = W / 2; CY = H / 2;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  if (reduceMotion) {
+    // Fondo estático: anillos concéntricos
+    var g = ctx.createRadialGradient(CX, CY, 0, CX, CY, Math.max(W, H) / 2);
+    g.addColorStop(0, 'rgba(132,255,0,0.20)');
+    g.addColorStop(0.5, 'rgba(132,255,0,0.05)');
+    g.addColorStop(1, 'rgba(5,6,5,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+    for (var r = 30; r < Math.max(W, H) / 1.4; r += 46) {
+      ctx.beginPath();
+      ctx.arc(CX, CY, r, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(132,255,0,' + (0.16 * (1 - r / (Math.max(W, H) / 1.4))).toFixed(3) + ')';
+      ctx.stroke();
+    }
+  } else {
+    var N = 340, parts = [];
+    function spawn(p){
+      p.a = Math.random() * Math.PI * 2;              // ángulo
+      p.r = Math.random() * Math.max(W, H) * 0.75 + 40; // radio
+      p.sp = 0.0035 + Math.random() * 0.006;           // giro
+      p.fall = 0.35 + Math.random() * 0.9;             // caída hacia el centro
+      p.size = 0.5 + Math.random() * 1.7;
+      p.hue = 78 + Math.random() * 22;                 // verde-lima
+      return p;
+    }
+    for (var i = 0; i < N; i++) { parts.push(spawn({})); parts[i].r *= Math.random(); }
+
+    var running = true;
+    document.addEventListener('visibilitychange', function(){
+      running = !document.hidden;
+      if (running) requestAnimationFrame(frame);
+    });
+
+    function frame(){
+      if (!running) return;
+      ctx.clearRect(0, 0, W, H);
+
+      // halo central
+      var g = ctx.createRadialGradient(CX, CY, 0, CX, CY, Math.min(W, H) * 0.42);
+      g.addColorStop(0, 'rgba(191,255,0,0.16)');
+      g.addColorStop(0.4, 'rgba(132,255,0,0.06)');
+      g.addColorStop(1, 'rgba(5,6,5,0)');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.globalCompositeOperation = 'lighter';
+      for (var i = 0; i < N; i++) {
+        var p = parts[i];
+        p.a += p.sp * (1 + 90 / (p.r + 26));
+        p.r -= p.fall;
+        if (p.r < 6) spawn(p);
+        var x = CX + Math.cos(p.a) * p.r;
+        var y = CY + Math.sin(p.a) * p.r * 0.62; // elipse: túnel
+        var alpha = Math.min(0.85, 46 / (p.r + 14) + 0.08);
+        ctx.beginPath();
+        ctx.arc(x, y, p.size, 0, Math.PI * 2);
+        ctx.fillStyle = 'hsla(' + p.hue + ',100%,60%,' + alpha.toFixed(3) + ')';
+        ctx.fill();
+        // estela
+        ctx.beginPath();
+        ctx.arc(x, y, p.size * 2.6, 0, Math.PI * 2);
+        ctx.fillStyle = 'hsla(' + p.hue + ',100%,55%,' + (alpha * 0.12).toFixed(3) + ')';
+        ctx.fill();
+      }
+      ctx.globalCompositeOperation = 'source-over';
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+})();
+</script>
