@@ -101,6 +101,7 @@ section{padding:6rem 0}
 .about-image figcaption{position:absolute;left:.9rem;bottom:.9rem;background:rgba(5,6,5,.8);border:1px solid var(--line);border-radius:50px;padding:.35rem 1rem;font-family:var(--font-display);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary)}
 .about-image--past{max-width:56%;justify-self:end;opacity:.9}
 .about-image--past img{box-shadow:0 0 24px rgba(132,255,0,.16)}
+.about-image--past figcaption{position:static;display:inline-block;margin-top:.55rem}
 
 /* ============ LINE-UP ============ */
 #lineup{background:var(--bg-panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -112,30 +113,21 @@ section{padding:6rem 0}
 .headliner__name{font-size:clamp(2rem,5vw,3.2rem);font-weight:900;line-height:1.02;text-transform:uppercase;text-shadow:0 0 20px rgba(132,255,0,.45)}
 .headliner__alias{font-family:var(--font-display);color:var(--primary);letter-spacing:.2em;font-size:1rem;text-transform:uppercase}
 .headliner__desc{color:var(--text-dim);font-size:.95rem;margin-top:.6rem;max-width:28rem}
-.artists-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+.artists-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;align-items:start}
 .artist-card{background:var(--bg-card);border:1px solid rgba(132,255,0,.14);text-align:center;border-radius:12px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
 .artist-card:hover{transform:translateY(-8px);box-shadow:0 0 30px rgba(191,255,0,.4);border-color:var(--line)}
-.artist-photo{width:100%;aspect-ratio:4/5;object-fit:cover}
-.artist-art{width:100%;aspect-ratio:4/5;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.artist-art--ring{background:
-  radial-gradient(circle at 50% 50%,rgba(132,255,0,.16) 0,transparent 34%),
-  repeating-radial-gradient(circle at 50% 50%,rgba(132,255,0,.34) 0 1px,transparent 1px 13%),
-  conic-gradient(from 180deg at 50% 50%,#050605 0deg,#0e1a06 110deg,#050605 200deg,#12210a 300deg,#050605 360deg)}
-.artist-art .initials{font-family:var(--font-display);font-weight:900;font-size:clamp(2.4rem,6vw,3.4rem);letter-spacing:.08em;padding-left:.08em;color:var(--text);text-shadow:0 0 22px var(--glow)}
-.artist-art .soon{position:absolute;bottom:.9rem;left:50%;transform:translateX(-50%);font-family:var(--font-display);font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--text-dim);white-space:nowrap}
+.artist-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
 .artist-info{padding:1.2rem 1rem 1.4rem}
-.artist-info h3{font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase}
-.artist-info .artist-alias{color:var(--primary);font-family:var(--font-display);font-size:.72rem;letter-spacing:.24em;margin-top:.35rem;text-transform:uppercase}
-.artists-grid{align-items:start}
-.artist-bio{margin-top:1rem;text-align:center}
-.artist-bio summary{list-style:none;display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-family:var(--font-display);font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--secondary);border:1px solid var(--line);border-radius:50px;padding:.42rem 1.05rem;transition:all .3s}
-.artist-bio summary::-webkit-details-marker{display:none}
-.artist-bio summary::after{content:"+";font-size:.9rem;line-height:1}
-.artist-bio[open] summary::after{content:"−"}
-.artist-bio summary:hover{border-color:var(--primary);color:var(--primary)}
-.artist-bio p{text-align:left;font-size:.84rem;color:var(--text-dim);margin-top:.9rem;line-height:1.65}
-.artist-genres{font-size:.74rem;color:var(--text-dim);letter-spacing:.08em;margin-top:.4rem;text-transform:uppercase}
-.headliner__info .artist-bio{text-align:left}
+.artist-info h3{font-size:1.2rem;letter-spacing:.05em;text-transform:uppercase}
+.artist-genres{font-size:.72rem;color:var(--secondary);letter-spacing:.1em;margin-top:.5rem;text-transform:uppercase}
+/* Bios en bloque legible bajo la cuadrícula */
+.artist-bios{margin-top:3.2rem;display:grid;gap:1.3rem;max-width:52rem;margin-left:auto;margin-right:auto}
+.artist-bio-block{background:var(--bg-card);border:1px solid rgba(132,255,0,.14);border-radius:12px;padding:1.6rem 1.9rem}
+.artist-bio-block__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6rem 1rem;margin-bottom:1rem}
+.artist-bio-block h3{font-size:1.3rem;text-transform:uppercase;letter-spacing:.04em}
+.artist-bio-block .artist-genres{margin-top:0}
+.artist-bio-block p{font-size:.87rem;color:var(--text-dim);line-height:1.68;margin-top:.75rem}
+.artist-bio-block p:first-of-type{margin-top:0}
 
 /* ============ ENTRADAS ============ */
 .tickets-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-bottom:3rem}
@@ -317,10 +309,6 @@ a.sale-item:hover{border-color:var(--line);background:rgba(132,255,0,.05)}
           <div class="artist-info">
             <h3>Mireya Vice</h3>
             <p class="artist-genres">Tech House · House</p>
-            <details class="artist-bio">
-              <summary>Bio</summary>
-              <p>DJ valenciana. Su estilo se mueve entre el tech house y el house, y cada una de sus sesiones es diferente.</p>
-            </details>
           </div>
         </div>
         <div class="artist-card reveal">
@@ -328,12 +316,6 @@ a.sale-item:hover{border-color:var(--line);background:rgba(132,255,0,.05)}
           <div class="artist-info">
             <h3>Hodei6z</h3>
             <p class="artist-genres">Afro House · Minimal · Techno</p>
-            <details class="artist-bio">
-              <summary>Bio</summary>
-              <p>Hodei Zabalza (Olite/Erriberri, Navarra, 1999) comenzó muy pronto su andadura en la música, con nueve años de percusión y otros tantos de guitarra eléctrica. Por influencia de amigos cercanos descubrió la música electrónica, y empezó a explorar varios estilos manteniendo siempre una esencia melódica envolvente con ritmos marcados entre 118 y 130 bpm.</p>
-              <p>Sus sesiones destacan por una gran selección musical: arrancan a bajos bpm con melodías tribales de afro house, siguen con temas más movidos de minimal y deep house, de ritmos elegantes y sutiles que te llevan por su viaje musical, y acaban con sonidos más agresivos y a más bpm, inclinándose hacia el techno y el electro.</p>
-              <p>Muy comprometido con la cultura electrónica y de club, desarrolla los eventos Smooth Sounds en su pueblo natal para impulsar la escena local con invitados de Navarra y Euskadi. Actualmente frecuenta clubs de Iruña y Vitoria-Gasteiz y realiza su programa mensual Smooth Sounds Radioshow en DLC Kultur (Iruña).</p>
-            </details>
           </div>
         </div>
         <div class="artist-card reveal">
@@ -341,11 +323,33 @@ a.sale-item:hover{border-color:var(--line);background:rgba(132,255,0,.05)}
           <div class="artist-info">
             <h3>DJ Antuan</h3>
             <p class="artist-genres">Trance · Progressive · Vinilo</p>
-            <details class="artist-bio">
-              <summary>Bio</summary>
-              <p>Destaca por pinchar con vinilo, con mezclas frescas, ritmos potentes y buena vibra. Ha formado parte de eventos destacados como Valhala (Soria), el Festival Remember de Romanos (Zaragoza) y la Feria del Vinilo de Bilbao, además del pub La Luna (Alfaro) y el pub Tótem (Rincón de Soto), y es residente en Happy Party Alfaro. Sus sesiones se caracterizan por mezclas potentes cargadas de energía, conectando con el público en cada set.</p>
-            </details>
           </div>
+        </div>
+      </div>
+
+      <div class="artist-bios">
+        <div class="artist-bio-block reveal">
+          <div class="artist-bio-block__head">
+            <h3>Mireya Vice</h3>
+            <span class="artist-genres">Tech House · House · Valencia</span>
+          </div>
+          <p>DJ valenciana. Su estilo se mueve entre el tech house y el house, y cada una de sus sesiones es diferente.</p>
+        </div>
+        <div class="artist-bio-block reveal">
+          <div class="artist-bio-block__head">
+            <h3>Hodei6z</h3>
+            <span class="artist-genres">Afro House · Minimal · Techno · Navarra</span>
+          </div>
+          <p>Hodei Zabalza (Olite/Erriberri, Navarra, 1999) comenzó muy pronto su andadura en la música, con nueve años de percusión y otros tantos de guitarra eléctrica. Por influencia de amigos cercanos descubrió la música electrónica, y empezó a explorar varios estilos manteniendo siempre una esencia melódica envolvente con ritmos marcados entre 118 y 130 bpm.</p>
+          <p>Sus sesiones destacan por una gran selección musical: arrancan a bajos bpm con melodías tribales de afro house, siguen con temas más movidos de minimal y deep house, de ritmos elegantes y sutiles que te llevan por su viaje musical, y acaban con sonidos más agresivos y a más bpm, inclinándose hacia el techno y el electro.</p>
+          <p>Muy comprometido con la cultura electrónica y de club, desarrolla los eventos Smooth Sounds en su pueblo natal para impulsar la escena local con invitados de Navarra y Euskadi. Actualmente frecuenta clubs de Iruña y Vitoria-Gasteiz y realiza su programa mensual Smooth Sounds Radioshow en DLC Kultur (Iruña).</p>
+        </div>
+        <div class="artist-bio-block reveal">
+          <div class="artist-bio-block__head">
+            <h3>DJ Antuan</h3>
+            <span class="artist-genres">Trance · Progressive · Vinilo</span>
+          </div>
+          <p>Destaca por pinchar con vinilo, con mezclas frescas, ritmos potentes y buena vibra. Ha formado parte de eventos destacados como Valhala (Soria), el Festival Remember de Romanos (Zaragoza) y la Feria del Vinilo de Bilbao, además del pub La Luna (Alfaro) y el pub Tótem (Rincón de Soto), y es residente en Happy Party Alfaro. Sus sesiones se caracterizan por mezclas potentes cargadas de energía, conectando con el público en cada set.</p>
         </div>
       </div>
     </div>
