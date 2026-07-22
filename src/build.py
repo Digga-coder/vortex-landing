@@ -83,4 +83,7 @@ def construir(tickets_url=''):
 
 
 if __name__ == '__main__':
-    construir(sys.argv[1] if len(sys.argv) > 1 else '')
+    # Por defecto, el botón de compra apunta a la tienda online.
+    # Pásale otra URL como argumento para cambiarla.
+    TIENDA_POR_DEFECTO = 'https://entradas.frecuenzy.com'
+    construir(sys.argv[1] if len(sys.argv) > 1 else TIENDA_POR_DEFECTO)
